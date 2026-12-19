@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-19T20:28:12.966082+00:00",
+  "updated": "2026-12-19T23:23:19.668818+00:00",
   "articles": [
+    {
+      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "source": "Eurogamer",
+      "published": "Fri, 18 Dec 2026 20:01:20 +0000"
+    },
     {
       "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
       "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
@@ -8,34 +14,10 @@
       "published": "Fri, 18 Dec 2026 18:03:44 +0000"
     },
     {
-      "title": "2027 Upcoming Games Release Schedule",
-      "url": "https://www.gamespot.com/articles/2027-upcoming-games-release-schedule/",
-      "source": "GameSpot",
-      "published": "Thu, 17 Sep 2026 17:34:25 +0000"
-    },
-    {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
       "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
-      "url": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 17:51:12 +0000"
-    },
-    {
-      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 20:09:16 +0000"
-    },
-    {
-      "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
-      "url": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
-      "source": "GameSpot",
-      "published": "Fri, 18 Dec 2026 17:17:11 +0000"
+      "published": "Sat, 19 Dec 2026 22:41:42 +0000"
     },
     {
       "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
@@ -44,88 +26,28 @@
       "published": "Sat, 19 Dec 2026 15:17:14 +0000"
     },
     {
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "title": "My Christmas list of dream MMOs that'll probably never happen",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-      "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 13:52:23 +0000"
-    },
-    {
-      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
-      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 19:28:19 +0000"
-    },
-    {
-      "title": "Every Avengers: Doomsday Character Ranked By Usefulness",
-      "url": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-      "source": "Eurogamer",
-      "published": "Fri, 18 Dec 2026 18:36:00 +0000"
-    },
-    {
-      "title": "What Exactly Is Going on With Spider-Man in Avengers: Doomsday?",
-      "url": "https://www.ign.com/articles/avengers-doomsday-spider-man-theory",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "source": "Eurogamer",
-      "published": "Sat, 19 Dec 2026 13:02:40 +0000"
-    },
-    {
       "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
       "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
       "source": "Eurogamer",
       "published": "Sat, 19 Dec 2026 16:31:10 +0000"
     },
     {
-      "title": "An Outlast movie is once again in the works",
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "source": "Eurogamer",
-      "published": "Sat, 19 Dec 2026 12:05:00 +0000"
-    },
-    {
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "source": "PC Gamer",
-      "published": "Sat, 19 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
-      "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
-      "source": "IGN",
-      "published": "Sat, 19 Dec 2026 15:05:00 +0000"
-    },
-    {
-      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-      "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "title": "Top 10 New Board Games Of 2026",
+      "url": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
       "source": "GameSpot",
-      "published": "Sat, 19 Dec 2026 11:28:15 +0000"
+      "published": "Sat, 19 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "What we've been playing - \"I liked the talking frogs\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+      "source": "Eurogamer",
+      "published": "Sat, 19 Dec 2026 10:39:10 +0000"
+    },
+    {
+      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "source": "PC Gamer",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
     },
     {
       "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
@@ -134,10 +56,34 @@
       "published": "Sat, 19 Dec 2026 14:30:00 +0000"
     },
     {
-      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "source": "PC Gamer",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+      "source": "IGN",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
       "source": "Eurogamer",
-      "published": "Sat, 19 Dec 2026 15:20:50 +0000"
+      "published": "Sat, 19 Dec 2026 13:02:40 +0000"
+    },
+    {
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "source": "Eurogamer",
+      "published": "Sat, 19 Dec 2026 11:33:50 +0000"
+    },
+    {
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "source": "GameSpot",
+      "published": "Sat, 19 Dec 2026 11:28:15 +0000"
     },
     {
       "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
@@ -146,10 +92,16 @@
       "published": "Sat, 19 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "source": "GameSpot",
-      "published": "Thu, 18 Jun 2026 15:01:00 +0000"
+      "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+      "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+      "source": "IGN",
+      "published": "Sat, 19 Dec 2026 21:00:00 +0000"
+    },
+    {
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "source": "PC Gamer",
+      "published": "Sat, 19 Dec 2026 22:50:57 +0000"
     },
     {
       "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
@@ -164,22 +116,70 @@
       "published": "Sat, 19 Dec 2026 18:00:00 +0000"
     },
     {
-      "title": "What we've been playing - \"I liked the talking frogs\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source": "IGN",
+      "published": "Sat, 19 Dec 2026 19:28:19 +0000"
+    },
+    {
+      "title": "Pokemon’s Promise Of Lifelong Companions Faces A New Test",
+      "url": "https://www.gamespot.com/articles/pokemons-promise-of-lifelong-companions-faces-a-new-test/",
+      "source": "GameSpot",
+      "published": "Sat, 19 Dec 2026 22:00:00 +0000"
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "source": "PC Gamer",
+      "published": "Sat, 19 Dec 2026 20:09:16 +0000"
+    },
+    {
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "source": "GameSpot",
+      "published": "Thu, 18 Jun 2026 15:01:00 +0000"
+    },
+    {
+      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
+      "url": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
+      "source": "IGN",
+      "published": "Sat, 19 Dec 2026 17:51:12 +0000"
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
       "source": "Eurogamer",
-      "published": "Sat, 19 Dec 2026 10:39:10 +0000"
+      "published": "Sat, 19 Dec 2026 15:20:50 +0000"
     },
     {
-      "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
-      "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-      "source": "GameSpot",
-      "published": "Fri, 18 Dec 2026 19:07:55 +0000"
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "source": "PC Gamer",
+      "published": "Sat, 19 Dec 2026 22:41:17 +0000"
     },
     {
-      "title": "Top 10 New Board Games Of 2026",
-      "url": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
+      "title": "2027 Upcoming Games Release Schedule",
+      "url": "https://www.gamespot.com/articles/2027-upcoming-games-release-schedule/",
       "source": "GameSpot",
-      "published": "Sat, 19 Dec 2026 14:00:00 +0000"
+      "published": "Thu, 17 Sep 2026 17:34:25 +0000"
+    },
+    {
+      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "source": "Eurogamer",
+      "published": "Fri, 18 Dec 2026 18:36:00 +0000"
+    },
+    {
+      "title": "An Outlast movie is once again in the works",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "source": "Eurogamer",
+      "published": "Sat, 19 Dec 2026 12:05:00 +0000"
+    },
+    {
+      "title": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
+      "url": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
+      "source": "IGN",
+      "published": "Sat, 19 Dec 2026 21:42:23 +0000"
     }
   ]
 }
