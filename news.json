@@ -1,35 +1,17 @@
 {
-  "updated": "2026-12-23T16:28:24.069350+00:00",
+  "updated": "2026-12-23T21:28:48.448272+00:00",
   "articles": [
     {
-      "title": "Forbidden Solitaire Is A Retro-Tinged Clean-‘Em-Up Masquerading As Horror",
-      "url": "https://www.gamespot.com/articles/forbidden-solitaire-is-a-retro-tinged-clean-em-up-masquerading-as-horror/",
-      "source": "GameSpot",
-      "published": "Tue, 22 Dec 2026 23:00:00 +0000"
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+      "source": "PC Gamer",
+      "published": "Wed, 23 Dec 2026 17:23:59 +0000"
     },
     {
-      "title": "The Best Games You Missed In 2026",
-      "url": "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/",
-      "source": "GameSpot",
-      "published": "Wed, 23 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 09:37:00 +0000"
-    },
-    {
-      "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
-      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-      "source": "Eurogamer",
-      "published": "Tue, 22 Dec 2026 14:26:50 +0000"
-    },
-    {
-      "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 09:57:10 +0000"
+      "title": "OpenAI Counters 'Speculation' That Sam Altman Is Spending Millions Upgrading His Compound to Prepare for an AI Doomsday",
+      "url": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 19:02:52 +0000"
     },
     {
       "title": "The Worst Alligator Hunter in GTA 6 – Leonida Man: Chapter 5",
@@ -38,100 +20,40 @@
       "published": "Sat, 03 Jan 2026 19:00:00 +0000"
     },
     {
-      "title": "Is The Further Mis-Adventures of Cliff Booth Art... or Just Pretending to Be?",
-      "url": "https://www.ign.com/articles/is-the-further-mis-adventures-of-cliff-booth-art-or-just-pretending-to-be",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
-      "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
-      "source": "GameSpot",
-      "published": "Tue, 22 Dec 2026 13:40:00 +0000"
-    },
-    {
-      "title": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel – IGN First",
-      "url": "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "‘We Don’t See How AI Could Help Us Solve the Biggest Puzzle’ – AI Offers a Magic Solution to Game Preservation, but the Reality Is Much More Complicated",
-      "url": "https://www.ign.com/articles/we-dont-see-how-ai-could-help-us-solve-the-biggest-puzzle-ai-offers-a-magic-solution-to-game-preservation-but-the-reality-is-much-more-complicated",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "GameSpot’s Top 10 Games of 2026",
-      "url": "https://www.gamespot.com/videos/gamespots-top-10-games-of-2026/",
-      "source": "GameSpot",
-      "published": "Tue, 22 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "My favorite game this year is a timely reminder about the importance of human connection",
-      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 03:49:40 +0000"
-    },
-    {
-      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 11:36:40 +0000"
-    },
-    {
-      "title": "The Explanation for Doctor Doom's Overpowered Magic in Avengers: Doomsday Was Hidden Under His Mask the Entire Time",
-      "url": "https://www.ign.com/articles/the-explanation-for-doctor-dooms-overpowered-magic-in-avengers-doomsday-was-hidden-under-his-mask-the-entire-time",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 14:48:01 +0000"
-    },
-    {
-      "title": "Steam is a strip mall now",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 11:00:59 +0000"
-    },
-    {
       "title": "14 Features GTA 6 Needs In 2027",
       "url": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
       "source": "GameSpot",
       "published": "Wed, 23 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "After Ace Combat 8, all I want is more time in the cockpit",
-      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+      "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
+      "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 18:17:30 +0000"
+    },
+    {
+      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
       "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 11:00:00 +0000"
+      "published": "Wed, 23 Dec 2026 18:29:09 +0000"
     },
     {
-      "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 14:10:20 +0000"
+      "title": "Avengers: Secret Wars Directors Are Confident It Will Release Next December",
+      "url": "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 18:35:28 +0000"
     },
     {
-      "title": "Gaming keyboard deals",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
       "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 11:22:47 +0000"
+      "published": "Wed, 23 Dec 2026 19:48:39 +0000"
     },
     {
-      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 12:21:00 +0000"
-    },
-    {
-      "title": "Gaming mouse deals 2026",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 10:56:07 +0000"
+      "title": "The Best Games You Missed In 2026",
+      "url": "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/",
+      "source": "GameSpot",
+      "published": "Wed, 23 Dec 2026 09:00:00 +0000"
     },
     {
       "title": "Best cheap PC controller deals",
@@ -140,10 +62,28 @@
       "published": "Wed, 23 Dec 2026 11:23:38 +0000"
     },
     {
-      "title": "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
-      "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
+      "title": "GameSpot’s Top 10 Games of 2026",
+      "url": "https://www.gamespot.com/videos/gamespots-top-10-games-of-2026/",
+      "source": "GameSpot",
+      "published": "Tue, 22 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 12:21:00 +0000"
+    },
+    {
+      "title": "After Critical Mauling, Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids",
+      "url": "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children",
       "source": "IGN",
-      "published": "Wed, 23 Dec 2026 12:54:50 +0000"
+      "published": "Wed, 23 Dec 2026 18:29:56 +0000"
+    },
+    {
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 18:53:00 +0000"
     },
     {
       "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
@@ -152,10 +92,58 @@
       "published": "Thu, 18 Jun 2026 15:01:00 +0000"
     },
     {
-      "title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
-      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
+      "title": "Obsession Director Curry Barker's Next Movie, Anything But Ghosts, Has a Hilarious Easter Egg in Its First Trailer",
+      "url": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 19:45:49 +0000"
+    },
+    {
+      "title": "Horsey Game Is The Most Human Game Of 2026",
+      "url": "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/",
+      "source": "GameSpot",
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly-Released Travis Scott Music Video",
+      "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 20:40:43 +0000"
+    },
+    {
+      "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
       "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 10:00:00 +0000"
+      "published": "Wed, 23 Dec 2026 14:10:20 +0000"
+    },
+    {
+      "title": "Steam is a strip mall now",
+      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+      "source": "PC Gamer",
+      "published": "Wed, 23 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Forbidden Solitaire Is A Retro-Tinged Clean-‘Em-Up Masquerading As Horror",
+      "url": "https://www.gamespot.com/articles/forbidden-solitaire-is-a-retro-tinged-clean-em-up-masquerading-as-horror/",
+      "source": "GameSpot",
+      "published": "Tue, 22 Dec 2026 23:00:00 +0000"
+    },
+    {
+      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 11:36:40 +0000"
+    },
+    {
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "source": "PC Gamer",
+      "published": "Wed, 23 Dec 2026 17:42:30 +0000"
+    },
+    {
+      "title": "Silver Palace Quick Review",
+      "url": "https://www.ign.com/articles/silver-palace-quick-review",
+      "source": "IGN",
+      "published": "Wed, 23 Dec 2026 19:00:00 +0000"
     },
     {
       "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
@@ -164,22 +152,34 @@
       "published": "Tue, 22 Dec 2026 19:00:00 +0000"
     },
     {
-      "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
+      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
       "source": "Eurogamer",
-      "published": "Tue, 22 Dec 2026 14:37:40 +0000"
+      "published": "Wed, 23 Dec 2026 10:00:00 +0000"
     },
     {
-      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+      "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 09:57:10 +0000"
+    },
+    {
+      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
       "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 15:57:53 +0000"
+      "published": "Wed, 23 Dec 2026 17:14:57 +0000"
     },
     {
-      "title": "Werwulf Review",
-      "url": "https://www.ign.com/articles/werwulf-review-robert-eggers",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 15:00:00 +0000"
+      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 18:09:30 +0000"
+    },
+    {
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 20:58:00 +0000"
     }
   ]
 }
