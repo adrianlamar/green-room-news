@@ -1,125 +1,11 @@
 {
-  "updated": "2026-12-24T16:19:57.024398+00:00",
+  "updated": "2026-12-24T21:25:42.508769+00:00",
   "articles": [
     {
-      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "source": "Eurogamer",
-      "published": "Thu, 24 Dec 2026 10:00:50 +0000"
-    },
-    {
-      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
       "source": "PC Gamer",
-      "published": "Thu, 24 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "The Best Games You Missed In 2026",
-      "url": "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/",
-      "source": "GameSpot",
-      "published": "Wed, 23 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "title": "Avengers: Doomsday, Dune: Part 3, and Why We Keep Falling for Tyrants",
-      "url": "https://www.ign.com/articles/avengers-doomsday-dune-part-3-and-why-we-keep-falling-for-tyrants",
-      "source": "IGN",
-      "published": "Thu, 24 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 23:59:30 +0000"
-    },
-    {
-      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 22:49:53 +0000"
-    },
-    {
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 17:42:30 +0000"
-    },
-    {
-      "title": "Horsey Game Is The Most Human Game Of 2026",
-      "url": "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/",
-      "source": "GameSpot",
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 18:53:00 +0000"
-    },
-    {
-      "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
-      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-      "source": "IGN",
-      "published": "Thu, 24 Dec 2026 01:35:01 +0000"
-    },
-    {
-      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 19:48:39 +0000"
-    },
-    {
-      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "source": "Eurogamer",
-      "published": "Thu, 24 Dec 2026 09:55:40 +0000"
-    },
-    {
-      "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
-      "url": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
-      "source": "IGN",
-      "published": "Wed, 23 Dec 2026 22:28:32 +0000"
-    },
-    {
-      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 20:58:00 +0000"
-    },
-    {
-      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-      "source": "PC Gamer",
-      "published": "Wed, 23 Dec 2026 18:29:09 +0000"
-    },
-    {
-      "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-      "source": "PC Gamer",
-      "published": "Thu, 24 Dec 2026 01:58:48 +0000"
-    },
-    {
-      "title": "Valve is terrorising its own MOBA with game-breaking items",
-      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-      "source": "PC Gamer",
-      "published": "Thu, 24 Dec 2026 10:39:11 +0000"
-    },
-    {
-      "title": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
-      "url": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy",
-      "source": "IGN",
-      "published": "Thu, 24 Dec 2026 11:45:38 +0000"
-    },
-    {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "source": "GameSpot",
-      "published": "Thu, 18 Jun 2026 15:01:00 +0000"
-    },
-    {
-      "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-      "source": "Eurogamer",
-      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
+      "published": "Thu, 24 Dec 2026 19:33:04 +0000"
     },
     {
       "title": "2026 Was A Golden Year For Warhammer 40K Games",
@@ -128,28 +14,64 @@
       "published": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
+      "title": "Horsey Game Is The Most Human Game Of 2026",
+      "url": "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/",
+      "source": "GameSpot",
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 20:58:00 +0000"
+    },
+    {
+      "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
+      "url": "https://www.ign.com/articles/egift-card-deals-december-2026",
+      "source": "IGN",
+      "published": "Thu, 24 Dec 2026 18:40:00 +0000"
+    },
+    {
       "title": "Fire Emblem: Fortune’s Weave Changed How I Think About My Army",
       "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
       "source": "GameSpot",
       "published": "Thu, 24 Dec 2026 11:00:00 +0000"
     },
     {
-      "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
-      "url": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
-      "source": "IGN",
-      "published": "Thu, 24 Dec 2026 14:42:17 +0000"
-    },
-    {
-      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "source": "PC Gamer",
-      "published": "Thu, 24 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
       "source": "Eurogamer",
-      "published": "Wed, 23 Dec 2026 18:09:30 +0000"
+      "published": "Thu, 24 Dec 2026 09:55:40 +0000"
+    },
+    {
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "source": "Eurogamer",
+      "published": "Thu, 24 Dec 2026 12:41:10 +0000"
+    },
+    {
+      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
+      "url": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
+      "source": "IGN",
+      "published": "Thu, 24 Dec 2026 17:55:00 +0000"
+    },
+    {
+      "title": "Today’s Top Deals: 007 First Light, Sony WH-1000XM6 Headphones, Up to 20% Off Select eGift Cards, and More.",
+      "url": "https://www.ign.com/articles/best-deals-for-december-24-2026",
+      "source": "IGN",
+      "published": "Thu, 24 Dec 2026 16:20:00 +0000"
+    },
+    {
+      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 17:36:37 +0000"
     },
     {
       "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
@@ -158,28 +80,106 @@
       "published": "Thu, 24 Dec 2026 12:40:10 +0000"
     },
     {
-      "title": "The Best 2026 Games No One Is Talking About",
-      "url": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
-      "source": "GameSpot",
+      "title": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
+      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
+      "source": "IGN",
       "published": "Thu, 24 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "Will The Mummy: Book of the Dead Revive the Romantic Blockbuster?",
-      "url": "https://www.ign.com/articles/will-the-mummy-book-of-the-dead-revive-the-romantic-blockbuster",
-      "source": "IGN",
-      "published": "Thu, 24 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "14 Features GTA 6 Needs In 2027",
-      "url": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
-      "source": "GameSpot",
-      "published": "Wed, 23 Dec 2026 16:00:00 +0000"
+      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 18:03:33 +0000"
     },
     {
       "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
       "url": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
       "source": "GameSpot",
       "published": "Thu, 24 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
+      "url": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
+      "source": "GameSpot",
+      "published": "Thu, 24 Dec 2026 21:00:00 +0000"
+    },
+    {
+      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "source": "Eurogamer",
+      "published": "Thu, 24 Dec 2026 10:00:50 +0000"
+    },
+    {
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "source": "IGN",
+      "published": "Thu, 24 Dec 2026 17:50:00 +0000"
+    },
+    {
+      "title": "The Best 2026 Games No One Is Talking About",
+      "url": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
+      "source": "GameSpot",
+      "published": "Thu, 24 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+      "source": "Eurogamer",
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 18:09:30 +0000"
+    },
+    {
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "source": "IGN",
+      "published": "Thu, 24 Dec 2026 18:15:00 +0000"
+    },
+    {
+      "title": "Valve is terrorising its own MOBA with game-breaking items",
+      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 10:39:11 +0000"
+    },
+    {
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "source": "GameSpot",
+      "published": "Thu, 18 Jun 2026 15:01:00 +0000"
+    },
+    {
+      "title": "Mixtape Is A Reminder That You Never Really Stop Growing Up",
+      "url": "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/",
+      "source": "GameSpot",
+      "published": "Thu, 24 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "source": "Eurogamer",
+      "published": "Wed, 23 Dec 2026 18:53:00 +0000"
+    },
+    {
+      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "source": "PC Gamer",
+      "published": "Thu, 24 Dec 2026 17:00:00 +0000"
     }
   ]
 }
