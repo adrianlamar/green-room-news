@@ -1,89 +1,35 @@
 {
-  "updated": "2026-12-31T15:39:30.949216+00:00",
+  "updated": "2026-12-31T21:48:47.643498+00:00",
   "articles": [
+    {
+      "title": "Epic Is Giving Away Payday 3 For Free This Week",
+      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "source": "GameSpot",
+      "published": "Thu, 18 Jun 2026 15:01:00 +0000"
+    },
+    {
+      "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
+      "url": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 19:10:00 +0000"
+    },
+    {
+      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "source": "Eurogamer",
+      "published": "Thu, 31 Dec 2026 17:24:40 +0000"
+    },
+    {
+      "title": "Baywatch Revival Episode 1 — 'Lost Girl' Review",
+      "url": "https://www.ign.com/articles/baywatch-revival-episode-1-lost-girl-review",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 21:23:09 +0000"
+    },
     {
       "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
       "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
       "source": "Eurogamer",
       "published": "Thu, 31 Dec 2026 14:57:00 +0000"
-    },
-    {
-      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-      "source": "PC Gamer",
-      "published": "Thu, 31 Dec 2026 14:55:00 +0000"
-    },
-    {
-      "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-      "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-      "source": "PC Gamer",
-      "published": "Wed, 30 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "My favorite game of 2026 looks like it comes from 1996",
-      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-      "source": "PC Gamer",
-      "published": "Wed, 30 Dec 2026 16:19:33 +0000"
-    },
-    {
-      "title": "Onimusha: Way Of The Sword Perfectly Captured What I Love About Fencing",
-      "url": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-perfectly-captured-what-i-love-about-fencing/",
-      "source": "GameSpot",
-      "published": "Wed, 30 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-      "source": "Eurogamer",
-      "published": "Thu, 31 Dec 2026 11:32:40 +0000"
-    },
-    {
-      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
-      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 11:02:48 +0000"
-    },
-    {
-      "title": "The 43 Biggest Upcoming Movies to Watch in 2027",
-      "url": "https://www.ign.com/articles/upcoming-movies-to-watch-in-2027",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "The Most Dateable Gaming Characters In 2026",
-      "url": "https://www.gamespot.com/videos/the-most-dateable-gaming-characters-in-2026/",
-      "source": "GameSpot",
-      "published": "Wed, 30 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "source": "Eurogamer",
-      "published": "Wed, 30 Dec 2026 10:11:00 +0000"
-    },
-    {
-      "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
-      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 10:14:53 +0000"
-    },
-    {
-      "title": "Doctor Doom Actor From Unreleased Fantastic Four Movie Calls for Its Release Following Avengers: Doomsday",
-      "url": "https://www.ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 00:06:38 +0000"
-    },
-    {
-      "title": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
-      "url": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
-      "source": "GameSpot",
-      "published": "Wed, 30 Dec 2026 22:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Galactic Racer’s Trash Talk Makes You Truly Hate Your Opponents",
-      "url": "https://www.gamespot.com/articles/star-wars-galactic-racers-trash-talk-makes-you-truly-hate-your-opponents/",
-      "source": "GameSpot",
-      "published": "Wed, 30 Dec 2026 17:00:00 +0000"
     },
     {
       "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
@@ -92,22 +38,22 @@
       "published": "Thu, 31 Dec 2026 10:00:00 +0000"
     },
     {
-      "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
-      "url": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
+      "title": "The definition of a PC is changing, and I don't mind",
+      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+      "source": "PC Gamer",
+      "published": "Wed, 30 Dec 2026 16:19:01 +0000"
+    },
+    {
+      "title": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy",
+      "url": "https://www.ign.com/articles/bambu-lab-a1-3d-printer-deal-december-2026",
       "source": "IGN",
-      "published": "Thu, 31 Dec 2026 01:15:00 +0000"
+      "published": "Thu, 31 Dec 2026 19:00:00 +0000"
     },
     {
-      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "source": "Eurogamer",
-      "published": "Wed, 30 Dec 2026 15:01:40 +0000"
-    },
-    {
-      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "source": "Eurogamer",
-      "published": "Wed, 30 Dec 2026 17:12:50 +0000"
+      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+      "source": "PC Gamer",
+      "published": "Thu, 31 Dec 2026 17:00:00 +0000"
     },
     {
       "title": "I’ve Spent A Decade Playing VR Games, And This $20 Bundle Is Ridiculously Good",
@@ -116,22 +62,88 @@
       "published": "Thu, 31 Dec 2026 11:57:54 +0000"
     },
     {
-      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-      "source": "PC Gamer",
-      "published": "Wed, 30 Dec 2026 15:00:00 +0000"
+      "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
+      "url": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 19:10:00 +0000"
     },
     {
-      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "source": "PC Gamer",
-      "published": "Wed, 30 Dec 2026 23:15:21 +0000"
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 19:00:00 +0000"
     },
     {
-      "title": "PlayStation Plus Free Games For January 2027 Revealed",
-      "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+      "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "source": "Eurogamer",
+      "published": "Thu, 31 Dec 2026 15:41:00 +0000"
+    },
+    {
+      "title": "GTA 6 Surpasses Skyrim And Witcher 3 With A Reported 65 Million Copies Sold In 2026",
+      "url": "https://www.gamespot.com/gallery/top-10-best-selling-video-games-of-all-time/2900-4814/",
       "source": "GameSpot",
-      "published": "Wed, 30 Dec 2026 10:19:01 +0000"
+      "published": "Fri, 08 May 2026 12:22:00 +0000"
+    },
+    {
+      "title": "The Biggest Video Game Secrets And Easter Eggs: 2026 Edition",
+      "url": "https://www.gamespot.com/articles/best-video-game-secrets-easter-eggs-2026-edition/",
+      "source": "GameSpot",
+      "published": "Thu, 31 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know",
+      "url": "https://www.ign.com/articles/snaps-specs-ar-glasses-have-landed-heres-what-you-should-know",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 19:10:00 +0000"
+    },
+    {
+      "title": "Our Biggest 2026 Gaming Obsessions",
+      "url": "https://www.gamespot.com/videos/our-biggest-2026-gaming-obsessions/",
+      "source": "GameSpot",
+      "published": "Thu, 31 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "source": "Eurogamer",
+      "published": "Thu, 31 Dec 2026 11:32:40 +0000"
+    },
+    {
+      "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "source": "Eurogamer",
+      "published": "Thu, 31 Dec 2026 16:57:30 +0000"
+    },
+    {
+      "title": "Look Back Review",
+      "url": "https://www.ign.com/articles/look-back-live-action-review",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 21:47:18 +0000"
+    },
+    {
+      "title": "The Lisen 6,800mAh Power Bank and Wall Charger Duo Drops to Just $19.99 With Amazon Coupon",
+      "url": "https://www.ign.com/articles/lisen-power-bank-and-wall-charger-duo-deal-december-2026",
+      "source": "IGN",
+      "published": "Thu, 31 Dec 2026 20:40:00 +0000"
+    },
+    {
+      "title": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+      "url": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
+      "source": "GameSpot",
+      "published": "Wed, 30 Dec 2026 22:00:00 +0000"
+    },
+    {
+      "title": "My favorite game of 2026 looks like it comes from 1996",
+      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+      "source": "PC Gamer",
+      "published": "Wed, 30 Dec 2026 16:19:33 +0000"
+    },
+    {
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "source": "Eurogamer",
+      "published": "Wed, 30 Dec 2026 17:12:50 +0000"
     },
     {
       "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
@@ -140,34 +152,10 @@
       "published": "Thu, 31 Dec 2026 14:13:40 +0000"
     },
     {
-      "title": "India Bans Robert Eggers' Werwulf, Reportedly Due to Depictions of Satanism and Cannibalism",
-      "url": "https://www.ign.com/articles/werwulf-refused-certification-in-india",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 10:38:49 +0000"
-    },
-    {
-      "title": "Explore Vale Sangora With IGN's The Blood of Dawnwalker Map and Guide",
-      "url": "https://www.ign.com/articles/explore-vale-sangora-with-igns-the-blood-of-dawnwalker-map-and-guide",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
       "source": "PC Gamer",
-      "published": "Thu, 31 Dec 2026 03:06:04 +0000"
-    },
-    {
-      "title": "The definition of a PC is changing, and I don't mind",
-      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-      "source": "PC Gamer",
-      "published": "Wed, 30 Dec 2026 16:19:01 +0000"
-    },
-    {
-      "title": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
-      "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
-      "source": "IGN",
-      "published": "Thu, 31 Dec 2026 12:05:24 +0000"
+      "published": "Thu, 31 Dec 2026 14:55:00 +0000"
     },
     {
       "title": "2026’s Best Visuals, Mind-Blowing Moments, And Hidden Systems: 2026 Superlatives",
@@ -176,10 +164,22 @@
       "published": "Thu, 31 Dec 2026 09:00:00 +0000"
     },
     {
-      "title": "GTA 6 Surpasses Skyrim And Witcher 3 With A Reported 65 Million Copies Sold In 2026",
-      "url": "https://www.gamespot.com/gallery/top-10-best-selling-video-games-of-all-time/2900-4814/",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "source": "PC Gamer",
+      "published": "Thu, 31 Dec 2026 03:06:04 +0000"
+    },
+    {
+      "title": "Star Wars: Galactic Racer’s Trash Talk Makes You Truly Hate Your Opponents",
+      "url": "https://www.gamespot.com/articles/star-wars-galactic-racers-trash-talk-makes-you-truly-hate-your-opponents/",
       "source": "GameSpot",
-      "published": "Fri, 08 May 2026 12:22:00 +0000"
+      "published": "Wed, 30 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "source": "PC Gamer",
+      "published": "Wed, 30 Dec 2026 23:15:21 +0000"
     }
   ]
 }
